@@ -1,0 +1,11 @@
+.git
+.github
+.ipynb_checkpoints
+.vscode
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.db
+mlflow.db
